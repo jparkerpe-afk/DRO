@@ -1,7 +1,37 @@
 # DRO Campaign Website — Handoff
 
 **Read this first** when resuming work on cherylfordro.com after a session
-reset. Last updated 2026-07-31.
+reset. Last updated 2026-11-04 (post-election note below; the rest of this
+doc describes the campaign-era site and is kept as history).
+
+## Post-election state (2026-11-04) — read before the rest
+
+Election was Nov 3, 2026; results not yet certified at the time of this note.
+The site was cut down to a thank-you page:
+
+- **`index.html` is now a short thank-you note** (hero, a letter from Cheryl
+  that deliberately does not declare a result, contact block, "Paid for by"
+  footer). Contact = email, phone, "Del Rey Oaks, CA 93940". No forms, no
+  donate/volunteer asks, no Facebook (the campaign Facebook page is being shut
+  down — don't relink it).
+- **The full campaign one-pager is archived at
+  `_archive/index-campaign-2026.html`.** Jekyll skips underscore folders, so it
+  is not published. To restore: `git mv _archive/index-campaign-2026.html
+  index.html` (its asset paths are relative to the repo root, so it only works
+  from there). It's also in git history.
+- **`/events/` and `/endorsements/` are unpublished** via the `exclude:` list in
+  `_config.yml` (files stay in the repo). Remove a line to republish; delete the
+  folder to drop it for good. `sitemap.xml` lists only `/`.
+- Resident endorsers were never compiled into a master list — only the partial
+  13-name list on the 9/28 mailer (`C:\DRO\Mailer\Mailer_0928_1.pdf`).
+- If Cheryl is certified, the site can become a councilmember page; keep the
+  "Paid for by" disclosure until the committee is terminated (ask the treasurer).
+- Local preview: `launch.json`'s `scratchpad_serve.ps1` lives in Temp and keeps
+  getting wiped. A durable copy is at `C:\Stocks\.claude\scratchpad_serve.ps1`;
+  copy it to `C:\Users\jpark\AppData\Local\Temp\claude\scratchpad_serve.ps1`
+  if `preview_start` says the file doesn't exist.
+- `WeeklyEndorsement/` (untracked, inside the repo) holds the MC Weekly handoff
+  notes; keep it out of commits (stage files by name, never `git add -A`).
 
 ## What this is
 

@@ -10,3 +10,6 @@ exclude:
   # 2nd Meet & Greet (Sep 26) passed (added 2026-09-27) — remove this line to
   # republish /events/ once the page is updated for the next event.
   - events
+  # Campaign over (added 2026-11-04) — endorsements page taken down. Remove this
+  # line to republish it, or delete the endorsements/ folder for good.
+  - endorsements
