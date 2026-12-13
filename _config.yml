@@ -13,3 +13,9 @@ exclude:
   # Campaign over (added 2026-11-04) — endorsements page taken down. Remove this
   # line to republish it, or delete the endorsements/ folder for good.
   - endorsements
+  # Build/maintenance scripts (added 2026-11-24) — not part of the site. The meetings
+  # script's *output* folder (council-*/) is deliberately NOT excluded; that is the page.
+  - scripts
+  # Unlisted draft page, taken down once it became the homepage (added 2026-12-13).
+  # Remove this line to republish it as a draft area.
+  - preview-de8c275f2ec812b8
